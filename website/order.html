@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order | Portfolio</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo">EUNICE.SKY</h2>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="order.html" class="active">Place Order</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="backgr">
+
+        <section class="order">
+        <h1>Place an Order</h1>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="project">Project Type:</label>
+            <select id="project" name="project">
+                <option>Personal Website</option>
+                <option>Business Website</option>
+                <option>E-commerce</option>
+                <option>System Development</option>
+            </select>
+
+            <label for="message">Project Details:</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+
+            <button type="submit" class="btn">Submit Order</button>
+        </form>
+    </section>
+
+
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Web System Developer | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
